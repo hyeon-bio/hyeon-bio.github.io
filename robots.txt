@@ -1,4 +1,2 @@
 User-agent: *
-Disallow:
-
-Sitemap: https://hyeon-bio.github.io/sitemap.xml
+Disallow: /
