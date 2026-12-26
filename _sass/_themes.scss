@@ -39,3 +39,7 @@ html[data-theme="dark"] {
   --global-newsletter-bg-color: #e8e8e8;
   --global-newsletter-text-color: #1c1c1d;
 }
+.navbar .dropdown:hover > .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
