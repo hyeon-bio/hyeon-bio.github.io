@@ -1,13 +1,13 @@
 ---
 layout: page
-title: submenus
+title: research notes
 nav: true
-nav_order: 8
+nav_order: 2
 dropdown: true
 children:
-  - title: bookshelf
-    permalink: /books/
+  - title: Literature
+    permalink: /literature/
   - title: divider
-  - title: blog
-    permalink: /blog/
+  - title: Methods & Principles
+    permalink: /methods/
 ---
